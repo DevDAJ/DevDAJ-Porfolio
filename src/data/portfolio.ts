@@ -135,6 +135,37 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/DevDAJ/fitnexx",
     projectUrl: "https://fitnexxtracking.vercel.app/",
   },
+  {
+    title: "Mail | Self-hosted email client for your own domain",
+    description:
+      "Single-user email PWA built on Resend, Supabase and Cloudflare Pages",
+    bullets: [
+      "Built a self-hosted <strong>email PWA</strong> that receives domain mail through <strong>Resend</strong> webhooks into <strong>Supabase Edge Functions</strong>, storing messages and attachments in <strong>Postgres</strong> and <strong>Storage</strong>.",
+      "Locked the mailbox to a single owner with <strong>Row Level Security</strong> and <strong>Google sign-in</strong>, with one database function as the source of truth for database, storage and send policies.",
+      "Delivered new mail live over <strong>Supabase Realtime</strong> with <strong>Web Push</strong> notifications, server-side search and HTML mail rendered in a sandboxed iframe.",
+    ],
+    tags: ["PWA", "Email"],
+    technologies: [
+      "React",
+      "TypeScript",
+      "TanStack Start",
+      "Tailwind CSS",
+      "Supabase",
+      "Resend",
+      "Cloudflare Pages",
+    ],
+    featured: true,
+    cardImage: {
+      src: "/images/resendapp-inbox.png",
+      alt: "Mail inbox with message list",
+    },
+    extraCardImages: [
+      { src: "/images/resendapp-reader.png", alt: "Mail reading pane" },
+      { src: "/images/resendapp-compose.png", alt: "Mail compose dialog" },
+    ],
+    githubUrl: "https://github.com/DevDAJ/ResendApp",
+    projectUrl: "https://mail.devdaj.tech",
+  },
   // Still in progess, not working on it for now
   // {
   //   title: "DevDAJ IAM",
