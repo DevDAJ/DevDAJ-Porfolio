@@ -45,7 +45,7 @@ export const homepageSkills: HomepageSkill[] = [
   { label: "Tailwind CSS", icon: "siTailwindcss", category: "Frontend" },
   { label: "PostgreSQL", icon: "siPostgresql", category: "Backend" },
   { label: "Node.js", icon: "siNodedotjs", category: "Backend" },
-  { label: "Redux", icon: "siRedux", category: "State Manaagement" },
+  { label: "Redux", icon: "siRedux", category: "State Management" },
   { label: "Docker", icon: "siDocker", category: "Tooling" },
   { label: "AWS", icon: "aws", category: "Tooling" },
   { label: "Playwright", icon: "playwright", category: "Tooling" },
@@ -91,7 +91,6 @@ export const timeline: TimelineEntry[] = [
       "Drove <strong>AI-native development</strong> by adopting <strong>Claude Code</strong> and <strong>Cursor</strong>, using agentic workflows for scaffolding, refactoring, and code review to accelerate delivery while keeping human oversight on architecture and quality.",
       "Built <strong>AI-generated dashboards</strong> for internal tooling at <strong>Kloudius</strong>, leveraging AI-assisted workflows to move from spec to production dashboards faster while keeping code review and quality standards intact.",
       "Mentored <strong>6</strong> new engineers through <strong>architecture reviews</strong>, <strong>coding standards</strong>, and <strong>cross-platform</strong> release practices, accelerating their onboarding and enabling independent contributions to production systems.",
-      "Unblocked releases and raised quality by partnering across product and platform to keep <strong>shared components</strong> consistent across surfaces.",
     ],
   },
   {
@@ -111,7 +110,6 @@ export const timeline: TimelineEntry[] = [
       "Expanded <strong>Playwright E2E</strong> coverage to <strong>10</strong> business-critical user flows, adding automated regression protection for core workflows and reducing reliance on manual release validation.",
       "Managed <strong>Keycloak themes</strong> to keep authentication UI consistent with the product's design system.",
       "Shipped features without fragmenting UX by driving <strong>performance</strong>, polish, and <strong>shared UI patterns</strong> with <strong>SonarQube</strong> code-quality gates.",
-      "Built consistent, accessible component libraries with <strong>MUI (Material UI)</strong> reused across projects.",
     ],
   },
 ];
