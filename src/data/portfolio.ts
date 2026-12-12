@@ -84,12 +84,11 @@ export const timeline: TimelineEntry[] = [
     startLabel: "August 2024",
     endLabel: "Present",
     bullets: [
-      "Architected and shipped <strong>internal tooling</strong> adopted daily by <strong>5 teams</strong>, building authenticated <strong>REST APIs</strong> and dashboards on <strong>Dockerized Node.js</strong> services deployed to <strong>AWS</strong>, cutting process redundancy by <strong>30%</strong>.",
+      "Architected and shipped <strong>internal tooling</strong> adopted daily by <strong>5 teams</strong>, building authenticated <strong>REST APIs</strong> and <strong>AI-powered dashboards</strong> in <strong>PHP Laravel</strong>, <strong>Express</strong>, and <strong>Python</strong> on <strong>Dockerized</strong> services deployed to <strong>AWS</strong>, cutting process redundancy by <strong>30%</strong>.",
       "Scaled a <strong>React Native</strong> app across <strong>12 web, mobile, and TV platforms</strong> serving <strong>millions of users</strong>; standardized shared UI and state with <strong>Redux</strong> and <strong>Zustand</strong> for consistent behavior across device-specific implementations.",
       "Built and owned the internal <strong>DirecTV SDK</strong> for application ad flows and metric reporting, used by 100+ engineers across 12 platforms.",
       "Maintained quality with <strong>Jest</strong> and <strong>React Testing Library</strong> across the cross-platform codebase.",
       "Drove <strong>AI-native development</strong> by adopting <strong>Claude Code</strong> and <strong>Cursor</strong>, using agentic workflows for scaffolding, refactoring, and code review to accelerate delivery while keeping human oversight on architecture and quality.",
-      "Built <strong>AI-generated dashboards</strong> for internal tooling at <strong>Kloudius</strong>, leveraging AI-assisted workflows to move from spec to production dashboards faster while keeping code review and quality standards intact.",
       "Mentored <strong>6</strong> new engineers through <strong>architecture reviews</strong>, <strong>coding standards</strong>, and <strong>cross-platform</strong> release practices, accelerating their onboarding and enabling independent contributions to production systems.",
     ],
   },
